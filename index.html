@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samantha Maranan | Student Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+
+  <!-- SCROLL PROGRESS -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">Samantha Maranan</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="dark-toggle" id="darkToggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon" id="toggleIcon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-content fade-in">
+      <div class="hero-photo">
+        <img src="images/intro.jpg" alt="Samantha Nichole A. Maranan" class="profile-photo">
+      </div>
+      <p class="hero-eyebrow">Hello, I'm</p>
+      <h1 class="hero-name">Samantha Nichole A. Maranan</h1>
+      <p class="hero-title">2nd Year Bachelor of Computer Engineering Technology Student</p>
+      <p class="hero-tagline">Diapers, Deadlines and Dreams - I can make it work.</p>
+      <p class="hero-bio">Passionate about technology, design, and creating meaningful digital experiences that are both creative and engaging.</p>
+      <div class="hero-buttons">
+        <a href="#portfolio" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll down</span>
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Get to know me</p>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>Hi! I'm <strong>Samantha Nichole A. Maranan</strong>, I'm a second-year student at Batangas State University, and more than anything, I'm someone who believes in resilience, growth and chasing dreams. No matter how difficult the journey may be.</p>
+          <p>Becoming a <strong>mom</strong> at a young age changed my life in ways I never expected. It brought challenges, responsibilities and moments of doubt, but it also gave me a deeper sense of purpose. My child became my greatest motivation to keep going, to work harder and to build a better future for both of us.</p>
+          <div class="about-education">
+            <div class="edu-card">
+              <i class="fas fa-graduation-cap"></i>
+              <div>
+                <strong>Bachelor of Computer Engineering Technology</strong>
+                <span>2nd Year College Student - School Year 2026 to Present</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-skills reveal">
+          <h3>Skills</h3>
+          <div class="skills-grid">
+            <div class="skill-bar-wrap">
+              <div class="skill-label"><span>Communication Skill</span><span>90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-bar-wrap">
+              <div class="skill-label"><span>Multitasking</span><span>70%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-bar-wrap">
+              <div class="skill-label"><span>Organization</span><span>80%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-bar-wrap">
+              <div class="skill-label"><span>Decision-Making</span><span>60%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="60"></div></div>
+            </div>
+            <div class="skill-bar-wrap">
+              <div class="skill-label"><span>Reliability</span><span>75%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-bar-wrap">
+              <div class="skill-label"><span>Determination</span><span>85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hobbies reveal">
+        <h3>Fun Facts &amp; Hobbies</h3>
+        <div class="hobbies-grid">
+          <div class="hobby-card">
+            <i class="fas fa-camera"></i>
+            <span>Photography</span>
+            <p class="hobby-description">I love capturing life’s best moments, editing photos, and creating visual stories that feel warm and personal.</p>
+          </div>
+          <div class="hobby-card">
+            <i class="fas fa-music"></i>
+            <span>Music</span>
+            <p class="hobby-description">Listening to music keeps me motivated and helps me think creatively while working on projects.</p>
+          </div>
+          <div class="hobby-card">
+            <i class="fas fa-gamepad"></i>
+            <span>Gaming</span>
+            <p class="hobby-description">I enjoy gaming as a fun escape and a way to relax after a busy day of studying or creating content.</p>
+          </div>
+          <div class="hobby-card">
+            <i class="fas fa-paint-brush"></i>
+            <span>Digital Art</span>
+            <p class="hobby-description">Creating digital art lets me explore color, composition, and style in a playful way.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="section section-alt" id="portfolio">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">My Work</p>
+        <h2 class="section-title">Portfolio</h2>
+      </div>
+      <div class="filter-tabs reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="acad">Academic Works</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+        <button class="filter-btn" data-filter="vid">Video Editing</button>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card reveal" data-category="acad">
+          <div class="project-img">
+            <img src="images/canva.jpg" alt="The Two Faces of Cavite Mutiny: A Historical Perspective" class="project-image">
+            <div class="project-overlay">
+              <a href="https://canva.link/bq8k4vhfj4kb4t4" target="_blank" rel="noopener" class="btn btn-sm">View Project</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">Academic Works • Oct 2025</span>
+            <h3>The Two Faces of Cavite Mutiny: A Historical Perspective</h3>
+            <p>A research-based magazine paper exploring the contrasting narratives surrounding the Cavite Mutiny of 1872.</p>
+          </div>
+        </div>
+        <div class="project-card reveal" data-category="design">
+          <div class="project-img">
+            <img src="images/canva.jpg" alt="Academic Website Interface Design" class="project-image">
+            <div class="project-overlay">
+              <a href="https://bcpet2201.my.canva.site/bcpet2201-my-canva-site" target="_blank" rel="noopener" class="btn btn-sm">View Project</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">Design • Jan 2026</span>
+            <h3>Academic Website Interface Design</h3>
+            <p>A modern, user-friendly website design for an academic institution with a focus on usability and visual appeal.</p>
+          </div>
+        </div>
+        <div class="project-card reveal" data-category="vid">
+          <div class="project-img">
+            <img src="images/TikTok-Logo.jpg" alt="Creative Affiliate Content & Promotions" class="project-image">
+            <div class="project-overlay">
+              <a href="https://www.tiktok.com/@sammietwen?_r=1&_d=secCgYIASAHKAESPgo8f6YCutqVFADDIr%2Ff28BJPgsOG68CXQ8nYhBkm9sJqQaH3Ovgy0xbGQAUbXJGCqoNaU2YG4YT5IKUtBB9GgA%3D&_svg=1&checksum=7191d35e9034f8e0dff7ae7ffc4eed7e003362117dba5e3f82a1d9069abcb16a&item_author_type=1&reflow_sign_scene=7&rgssign=8.1.-Yyn24Itrt4gz38jHCcUJw&sec_uid=MS4wLjABAAAAiFhaz7IFGYf0hpNHwrX7n5-YHpXFQKkBw1vXV7beqbIntCa2t_4ahsZgrEByK46Z&sec_user_id=MS4wLjABAAAAiFhaz7IFGYf0hpNHwrX7n5-YHpXFQKkBw1vXV7beqbIntCa2t_4ahsZgrEByK46Z&share_app_id=1180&share_author_id=101667286339506176&share_link_id=56B08244-5E58-48A7-AEB1-28597D1D0374&share_region=PH&share_scene=1&sharer_language=en&social_share_type=4&source=h5_t&timestamp=1778756830&tt_from=copy&u_code=4eg3fedgc70fh&ug_btm=b8727%2Cb0&user_id=101667286339506176&utm_campaign=client_share&utm_medium=ios&utm_source=copy" target="_blank" rel="noopener" class="btn btn-sm">View Project</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">Video Editing • Jan 2026</span>
+            <h3>Creative Affiliate Content & Promotions</h3>
+            <p>Creating engaging video content for social media platforms, including editing, color correction, and adding effects.</p>
+          </div>
+        </div>
+        <div class="project-card reveal" data-category="vid">
+          <div class="project-img">
+            <img src="images/yt.jpg" alt="Cleaning Moments: A Visual Transformation" class="project-image">
+            <div class="project-overlay">
+              <a href="https://youtu.be/ToL_jRfHM6g?si=wTD9EQVa1gkzm1M4" target="_blank" rel="noopener" class="btn btn-sm">View Project</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">Video Editing • May 2026</span>
+            <h3>Cleaning Moments: A Visual Transformation</h3>
+            <p>A house cleaning routine with clips and simple effects highlighting the transformation from messy to clean.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">What I Offer</p>
+        <h2 class="section-title">Services</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fas fa-code"></i></div>
+          <h3>Photo Editing</h3>
+          <p>Enhancing and retouching photographs to create stunning visual content.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fas fa-layer-group"></i></div>
+          <h3>Basic Graphic Design</h3>
+          <p>Creating simple and visually appealing designs such as posters, social media posts and layouts using text, images and colors.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fas fa-file-powerpoint"></i></div>
+          <h3>Presentation Design</h3>
+          <p>Presentation design using Canva, creating clean and engaging slides with layouts, text, images, transitions and simple animations.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fas fa-video"></i></div>
+          <h3>Basic Video Editing</h3>
+          <p>Basic video editing for short-form content like reels and school projects, including trimming clips, adding transitions, text and music. </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS & ACHIEVEMENTS -->
+  <section class="section section-alt" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Kind Words</p>
+        <h2 class="section-title">Testimonials &amp; Achievements</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+          <p>"Samantha demonstrates strong dedication and responsibility in her academic work and collaborative activities. Beyond the classroom, she maintains a professional, approachable, and cooperative attitude, making her a reliable and respected individual among her peers.</p>
+          <div class="testimonial-author">
+            <img src="images/classmate.jpg" alt="Jamie Santos" class="author-avatar">
+            <div>
+              <strong>Ranuel Gallardo</strong>
+              <span>Classmate</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+          <p>"As her boyfriend, I’ve seen how strong and dedicated she is as both a mother and a student. She handles everything with so much love and determination. I’m really proud of how she balances her responsibilities and continues to work hard for her dreams."</p>
+          <div class="testimonial-author">
+            <img src="images/bf.jpg" alt="Prof. Maria Cruz" class="author-avatar">
+            <div>
+              <strong>Geddeil Dan Viaje</strong>
+              <span>Boyfriend</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="achievements reveal">
+        <h3>Achievements</h3>
+        <div class="achievements-grid">
+          <div class="achievement-card">
+            <i class="fas fa-star"></i>
+            <strong>Dean's Lister</strong>
+            <span>Academic Year 2025–2026</span>
+            <img src="images/dean's lister.jpg"Dean's Lister Certificate" class="achievement-image">
+          </div>
+          <div class="achievement-card">
+            <i class="fas fa-trophy"></i>
+            <strong>Academic Excellence Award</strong>
+            <span>College Recognition Program</span>
+            <img src="images/academic.jpg" alt="Academic Excellence Award" class="achievement-image">
+          </div>
+          <div class="achievement-card">
+            <i class="fas fa-laptop-code"></i>
+            <strong>Organization Head Treasurer</strong>
+            <span>Christian Campus Ministry</span>
+            <img src="images/christian campus ministry.jpg" alt="Organization Head Treasurer Certificate" class="achievement-image">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Let's Talk</p>
+        <h2 class="section-title">Contact Me</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+  <p>Feel free to reach out through email or Facebook. I'd love to connect, collaborate, or just have a chat!</p>
+  <div class="contact-details">
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=samanthanichole1125@gmail.com" target="_blank" class="contact-item">
+      <i class="fas fa-envelope"></i>
+      <span>samanthanichole1125@gmail.com</span>
+    </a>
+    <a href="https://www.facebook.com/sammie.maranan" target="_blank" class="contact-item">
+      <i class="fab fa-facebook-f"></i>
+      <span>sammie.maranan</span>
+    </a>
+  </div>
+  <div class="social-links">
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=samanthanichole1125@gmail.com" target="_blank" class="social-btn" aria-label="Email">
+      <i class="fas fa-envelope"></i>
+    </a>
+    <a href="https://www.facebook.com/sammie.maranan" target="_blank" class="social-btn" aria-label="Facebook">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+  </div>
+  <div class="contact-cta-buttons">
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=samanthanichole1125@gmail.com" target="_blank" class="btn btn-primary">
+      <i class="fas fa-envelope"></i> Send an Email
+    </a>
+    <a href="https://www.facebook.com/sammie.maranan" target="_blank" class="btn btn-outline">
+      <i class="fab fa-facebook-messenger"></i> Message on Facebook
+    </a>
+  </div>
+</div>
+<form class="contact-form reveal" id="contactForm">
+  <div class="form-row">
+    <div class="form-group">
+      <label for="name">Your Name</label>
+      <input type="text" id="name" name="name" placeholder="Jane Doe" required />
+    </div>
+    <div class="form-group">
+      <label for="email">Your Email</label>
+      <input type="email" id="email" name="email" placeholder="jane@email.com" required />
+    </div>
+  </div>
+  <div class="form-group">
+    <label for="subject">Subject</label>
+    <input type="text" id="subject" name="subject" placeholder="Project Collaboration" />
+  </div>
+  <div class="form-group">
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or idea..." required></textarea>
+  </div>
+
+  <!-- Two send options -->
+  <div class="form-send-options">
+    <button type="submit" name="sendMethod" value="email" class="btn btn-primary full-width" id="sendEmail">
+      <i class="fas fa-envelope"></i> Send via Email
+    </button>
+    <button type="button" class="btn btn-outline full-width" id="sendMessenger">
+      <i class="fab fa-facebook-messenger"></i> Send via Messenger
+    </button>
+  </div>
+
+  <p class="form-success" id="formSuccess"></p>
+</form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p class="footer-name">Samantha Nichole A. Maranan</p>
+        <p class="footer-tagline">Diapers, Deadlines and Dreams - I can make it work. </p>
+        <div class="footer-socials">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=samanthanichole1125@gmail.com" target="_blank" aria-label="Email">
+    <i class="fas fa-envelope"></i>
+  </a>
+  <a href="https://www.facebook.com/sammie.maranan" target="_blank" aria-label="Facebook">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+</div>
+        <p class="footer-copy">&copy; 2025 Samantha Maranan. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
